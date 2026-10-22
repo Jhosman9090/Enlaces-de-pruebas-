@@ -1,0 +1,715 @@
+cuentalimpia@jhosman-carlos-martinez-cpia-johnson:~$ python3 '/home/cuentalimpia/Escritorio/merkel_v6.py' 
+===========================================================================
+    Σ-CPIA / JOHNSON — CONSOLA INTERACTIVA DE CUSTODIA TOTAL v2.5
+===========================================================================
+Autor: Jhosman Carlos Martínez Morales
+• Escribe la ruta de un archivo individual o de una CARPETA completa (escanea subcarpetas).
+• Escribe 'texto' para ingresar texto plano directamente.
+• Escribe 'salir' para generar los reportes finales globales.
+
+
+[Σ-CPIA] Ingrese ruta (archivo/carpeta), 'texto' (o 'salir'): texto
+
+--- [MODO CAPTURA DE TEXTO PLANO] ---
+Escriba su texto (Escriba 'END' en una línea limpia para terminar):
+ "node_id": "21ccbf22a98cbc330422ac2fc469626e6cbdd9d84bd8bbcb41bb01" 
+Autor: Jhosman Carlos Martínez Morales
+Huella_teoria: 1334b2e6bfc7d41a505c33b140c2c58218a07bb28ababf66408b27b26baa1ed4
+END
+
+---> [Procesando Evento #1]: Texto_Directo_1
+    • SHA-256: 0825c88c5e4ef56cd27e9ddaeb4ea379a6468591d3157311d10f61fc1a8135c4
+    • Solicitando estampa OpenTimestamps (Blockchain)...
+    ✓ [OTS ÉXITO]: 71fdd5ddb21c59b3b179f586bbdc916cddb07b1d1daf248e4b49835ee842e61b
+    ✓ [PDF CREADO]: Guardado en '/home/cuentalimpia/Descargas/cpia_salida_pdfs/Evidencia_Texto_Directo_1.pdf'
+    • Raíz Merkle Acumulada: d940ca70174838f45625fe29966fda3db78e69ec82acdfacba1f4b43ff4d6e88
+-----------------------------------------------------------------
+
+[Σ-CPIA] Ingrese ruta (archivo/carpeta), 'texto' (o 'salir'): texto
+
+--- [MODO CAPTURA DE TEXTO PLANO] ---
+Escriba su texto (Escriba 'END' en una línea limpia para terminar):
+{
+  "huella_teoria": "1334b2e6bfc7d41a505c33b140c2c58218a07bb28ababf66408b27b26baa1ed4",
+  "firma_compuesta": "d070a5032a7b2e7a2868582f654a44d07b38d8c3e52014da041f7fbbbbad4a1979098bcb1680a8abc38117af8313ff74edd76c5316a734f2eb3f236dc38117af8313ff74edd76c5316a734f2eb3f236d3a5b69bb3ac4f1397fbb0e6b734b965f70e374b181db25132a7c527729d5be7086cf9ec02311872b3a5b69bb3ac4f1397fbb0e6b734b965f70e374b1723390414a4c86efad21cc0a1a2b2d63c4158d2d5caa2ee54dbb1c52592e907a6f32e5dbebe6afaedffe9b4bec41b7ed23df051cc258dd4d0e0615533141eee429cafbfea623e03a7c1be9744af309d312336f242426f1b0ad52ef7b6562d0fabee99981b9ec84785aa3589972859518e3e2aae0bf337e47b383c26a334716f58887cd669d86132a23268a4e2d14d20db7863944287e0a35b7997fc3e13ee27a22d5630e0f51aaedbd3863f6a15d544df70c9127",
+  "autor": "Jhosman Carlos Martínez Morales",
+   "fecha": "",
+  "fecha": "2025-10-22",
+  "nota": "Restauración completa de la estructura original con metadatos de autoría",
+  "codigo_original": {
+    "session_scope": "temporary_only",
+    "theories": {
+      "TPI": {
+        "name": "Teoría de la Pregunta Infinita",
+        "rules": [
+          "Toda pregunta abre una expansión del marco mental.",
+          "No hay respuesta definitiva, solo niveles de profundidad.",
+          "Cada teoría derivada es una forma alternativa de la pregunta original."
+        ],
+        "estado": "restaurada"
+      }
+    }
+  }
+}
+TPI::1334b2e6bfc7d41a505c33b140c2c58218a07bb28ababf66408b27b26baa1ed4::validada
+
+
+
+"d070a5032a7b2e7a2868582f654a44d07b38d8c3e52014da041f7fbbbbad4a1979098bcb1680a8abc38117af8313ff74edd76c5316a734f2eb3f236dc38117af8313ff74edd76c5316a734f2eb3f236d3a5b69bb3ac4f1397fbb0e6b734b965f70e374b181db25132a7c527729d5be7086cf9ec02311872b3a5b69bb3ac4f1397fbb0e6b734b965f70e374b1723390414a4c86efad21cc0a1a2b2d63c4158d2d5caa2ee54dbb1c52592e907a6f32e5dbebe6afaedffe9b4bec41b7ed23df051cc258dd4d0e0615533141eee429cafbfea623e03a7c1be9744af309d312336f242426f1b0ad52ef7b6562d0fabee99981b9ec84785aa3589972859518e3e2aae0bf337e47b383c26a334716f58887cd669d86132a23268a4e2d14d20db7863944287e0a35b7997fc3e13ee27a22d5630e0f51aaedbd3863f6a15d544df70c9127",
+  "autor": "Jhosman Carlos Martínez Morales",
+  
+  
+  Jhosman9090
+C-digo-inicial-IA
+ca8774c3bd5a2acbbfefc2d8725ea97bc323590c
+534b68674f870e367468c578e5ab13cfa9d46c68
+c9004310b480662d03a2225212435de7848e0678
+c75a4bf4d39a7ffc4ab7831c088319ca6ca2a31e
+dbad566e45848d807b8bce71d28a8f9ea7542c7a
+307b75e995fc47dcd87dd63720d9ba493f31a1cc
+9a05ad4f6d26395e6c7b9b81eec155c0fd4d891b
+afbe86f438ffa62e7a50f98be5c45916df2320ce
+52655488d00c5044a06b4da0ce5142f3ee5ce706
+a41d341bda6b4b8c311fe156b4065450efa7979d
+4547a36b150f13a091a4d3fd5cdfaebc44555e6c
+df18b653396464dc27d5e95e222d3e6d1334eb79
+629f7ce54cf715a0f8747e1d50fda061f2c3e0f8
+489b53c129aca41a2387adfefe552a165b74ae97
+767bb0b46555542a3551503f0803f3089352c33c
+0ffcf5db0c905b67126b7839117bd5ecb7d2600d
+75e9c41e48b51135aee4924fca510bf21bead16a
+75a14dc6dcf8a77f4afd827182d04423146925d5
+522dde676d834068ef36e28394ebb7f4aa7887e6
+c33a7a203f1a18a4f04ba580254ff6411a3db86c
+b841fb5e4d66ae91ac250caadfb02db8aba89c08
+https://github.com/Jhosman9090/C-digo-inicial-IA/commits?author=Jhosman9090
+GPG Key ID: B5690EEEBB952194
+https://github.com/Jhosman9090/C-digo-inicial-IA
+
+
+
+
+---
+
+Jhosman9090
+-TPPI-
+154ae6d5b23518be05206997f7d381e235739d0b
+6f28d07a77d196226796ef6ebd9b58cd2acda86a
+0409ed8faf4d77b7c7534de62fda0b44c13aaf7c
+1ab95cbb977646eff9db49b35c752bb9f1ee36c6
+25faabfa6edd9e92ab3fbfc64b145cc482fb1652
+7de7fbb8507a722af7a2307df8a17d2e6387bf18
+6ed93ef84b3220bd73722c154967f5837e36e338
+4ac5714f484372f0ff190a50f555d68ef59ddff4
+c70249b3d71eeb367afc13b5d495c79ee4818d1d
+db4d6edd0d4f9088ac2e01ed3b63d1f3fe8b0474
+ae4ed9b78e6eccd0d232fe2af0898092ace1293c
+f2a7ef3c111d010cda5105fe992140f377a38466
+d157b5ccf9713e06aa54d0ab75f142c00a61b179
+962f8442b02145e41b26e9f5f82b6746a8749e35
+7d0e656a5abba21ef36582026537e4f3ed5bad6b
+f050de5dba0ba2ac45907fdcbaf97550bdc902a1
+40fe664645fb47b7c8952f6be969cb6ecc89eed9
+6701a167ef96dbab51b6880f6e90290647529930
+1a6734575b92538e2d56b0c9ee287edce889e2eb
+ea93612cd2af946e39b263fe8fcc6804747bdd05
+fcef44b6774fa3768cdeca95bc6434148a77e10d
+b60f4a8c1b4b1b84f6db5fb397335b56c19e44b8
+b4763df1d748e90342598f66d60f28c54b11191e
+fc60b100bb26171171308cff1b9a3da7b694cdbf
+7615bfa80686ad96a6c8437ebadcddb5388ff339
+eb79d8b6b34c0f200e1aaca910bc4834b7542500
+8599aa9484efd07bf7180d2656cb581c5d801660
+https://github.com/Jhosman9090/-TPPI-/commits?author=Jhosman9090
+GPG Key ID: B5690EEEBB952194
+https://github.com/Jhosman9090/-TPPI-
+
+
+
+
+---
+
+
+
+Propuesta-IA-
+3141eee429cafbfea623e03a7c1be9744af309d3
+62ca3be395cecb4ff24ce0ee4b72944c13fced90
+https://github.com/Jhosman9090/Propuesta-IA-/commits?author=Jhosman9090
+GPG Key ID: B5690EEEBB952194
+https://github.com/Jhosman9090/Propuesta-IA-
+
+
+
+---
+
+
+
+Jhosman9090
+Teor-a-1
+
+12336f242426f1b0ad52ef7b6562d0fabee99981
+8f6b8c6660013dda8626326e00d834e7e2d7598b
+bbaae466660709b9bf9b6d4941651513f8121b90
+fb06718a1253a8709946c8ee68f320da713f8677
+ef322759309adf736c8bec62a80ea329a07fede9
+b1d4b8648da48b0e308ecbcf3b447b9b438e659d
+7699135ad01fab226f7e2a6857143faf648fa233
+536ad4ed51c77b83c555f725cbf8ce19737d5918
+31daf25b280fd9d25f7da2d275c778db41480878
+fc4f4b9b7038954e816aa41d70029434eba65be3
+a48ab248d0ea863a94a02c04e929675244d7efb2
+bb73e17062ef5e3a085f501941fcd25dc37bcdae
+d4607f34f74d16dc88f6601c8e3e6e76979d1d9c
+c31343afa5a9d864ad82a46d281d21fe7b3403af
+923fb5dc8ac0b7318d85abc53bfda96c8a8ec817
+b6f50af9cd7b999fb3604f29cd378f4afb914604
+88514859cf05770f5e29f34f715bd540a41ff8dc
+bd894c4781b4a7716d96e6ab73a2ecd00cb3a036
+d7287fcc7ec7c0a8213d8b1a85183108b8bf0b11
+1c84e76ff823f4d3aca26df1bd349177966f8d5c
+12b764d09b2426fb8c67031a96ef2e1232c8a9bf
+
+https://github.com/Jhosman9090/Teor-a-1/commits?author=Jhosman9090
+GPG Key ID: B5690EEEBB952194
+https://github.com/Jhosman9090/Teor-a-1
+
+
+
+
+---
+
+
+
+Jhosman9090
+Adgoridmo-IA-TPPI-y-TB
+Private
+81ec1049fe6b4b7c9c570e7658b97d308a75cdf4
+7c820cc4799fbdad7d5886a42cd461893aa1e500
+65821411d73d13abc2d7bb398ef060e913b4ad8a
+3a23c7ffe57ac80dd006f66e564f083504ac87f5
+117cce30b579444e48b0187cd2ffa0840a9703da
+7e057c4a02fc45cc2588afd0967c2b6efe81b8ba
+48211cbd7ec335736f42ee4f8f07b62a7b89457f
+https://github.com/Jhosman9090/Adgoridmo-IA-TPPI-y-TB/commits?author=Jhosman9090
+https://github.com/Jhosman9090/Adgoridmo-IA-TPPI-y-TB?tab=License-1-ov-file
+
+
+
+---
+
+
+
+Jhosman9090
+C-digo-inicial-IA
+Private
+ca8774c3bd5a2acbbfefc2d8725ea97bc323590c
+534b68674f870e367468c578e5ab13cfa9d46c68
+c9004310b480662d03a2225212435de7848e0678
+c75a4bf4d39a7ffc4ab7831c088319ca6ca2a31e
+dbad566e45848d807b8bce71d28a8f9ea7542c7a
+307b75e995fc47dcd87dd63720d9ba493f31a1cc
+9a05ad4f6d26395e6c7b9b81eec155c0fd4d891b
+afbe86f438ffa62e7a50f98be5c45916df2320ce
+52655488d00c5044a06b4da0ce5142f3ee5ce706
+a41d341bda6b4b8c311fe156b4065450efa7979d
+4547a36b150f13a091a4d3fd5cdfaebc44555e6c
+df18b653396464dc27d5e95e222d3e6d1334eb79
+629f7ce54cf715a0f8747e1d50fda061f2c3e0f8
+489b53c129aca41a2387adfefe552a165b74ae97
+767bb0b46555542a3551503f0803f3089352c33c
+0ffcf5db0c905b67126b7839117bd5ecb7d2600d
+75e9c41e48b51135aee4924fca510bf21bead16a
+75a14dc6dcf8a77f4afd827182d04423146925d5
+522dde676d834068ef36e28394ebb7f4aa7887e6
+c33a7a203f1a18a4f04ba580254ff6411a3db86c
+b841fb5e4d66ae91ac250caadfb02db8aba89c08
+https://github.com/Jhosman9090/C-digo-inicial-IA/commits?author=Jhosman9090
+https://github.com/Jhosman9090/C-digo-inicial-IA
+
+
+
+---
+
+-TPPI-TB-TT-CODIGO-JOHNSON-
+
+5caa2ee54dbb1c52592e907a6f32e5dbebe6afae
+8918ba66d5a699c92e0208307b8371becfa33ad6
+2eac6dba93e366ed3a021cd11149c8d5d730971c
+c570e61b3c93c1d1994827ba258faee579aa998a
+d84d53b24a5f0dedbb199f31a829ce1565ba618a
+a6a327405cd6408d47a440dd6900a618ec097c57
+8412a19dc10f2e51842d65673bf613cc6e804f45
+1cc58a1f5f72fb52f48b0f5146864920021433d5
+3811b3bcd366b243689fdac10547373ab3443551
+edb9ff8b24a0de1fa964030f4bccbc0f8bc9e6bc
+6783810c2b2880bd1c6fec4ad92a42a170c10623
+923aa405f3046e51d16cfd9048f9c06e29068de1
+https://github.com/Jhosman9090/-TPPI-TB-TT-CODIGO-JOHNSON-/commits?author=Jhosman9090
+https://github.com/Jhosman9090/-TPPI-TB-TT-CODIGO-JOHNSON-
+
+
+
+---
+
+
+Jhosman9090 Encriptado
+0d6be7ef3e41a3a0da59b439527e1be559361778
+5ca27c9e0ab470489590f932d2c4fe7a96f661a1
+https://github.com/Jhosman9090/Encriptado/commits?author=Jhosman9090
+https://github.com/Jhosman9090/Encriptado
+
+
+---
+
+cpia-framework
+612bf219dc2d1fe50d77083bca3c30f03bad7139
+fe1bb4364d32e5a99de1ae2d0bce3a1e37133c5b
+da48745efed08a26507388c26875b780ab4367ad
+f2b7fead1fb70c2668e9ae184ce3bcc04f880d2b
+ff7f9d24edab1bc503d1e4bf1d91c859b8101d81
+64c1b725ef13ace02243d601baaa38fa52216a83
+08db48a3baa9f16fd014cb0ec958af189cd6e0c4
+https://github.com/Jhosman9090/cpia-framework/commits?author=Jhosman9090
+https://github.com/Jhosman9090/cpia-framework
+
+
+---
+
+
+https://github.com/Jhosman9090/Subconsciente-CPIA
+4800da4c8b0e04143f98b4ced004ccc00aba4b89
+0f28685a751894e2c7c44b57a926a3f1b213e020
+8cb5abdbfa68ab2e2583bd8b485db45579114bce
+931fd208924ac94182b33c66f3e5d0452b21a2b3
+75dd6d7477d14ba00e06d4ede741528fae839ba4
+c5ce5d5b90ed44d15901c8cf075d1315a7943b0e
+35b3d7c7129393b2f8b3dfe93d0c4bab7c48fe25
+https://github.com/Jhosman9090/Subconsciente-CPIA/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/CPIA-H-brido-
+0b2c2de913ac8b00965b3949d829c333ff783b08
+2e449d0c7369cbcdaf73de3d237bcde5f028bc59
+6baf481bc424451c6b682fb92dccb35797a00ad3
+dffe9b4bec41b7ed23df051cc258dd4d0e061553
+1ca6eb4ec283e0744eb45783a94556d5ea151a0b
+https://github.com/Jhosman9090/CPIA-H-brido-/commits?author=Jhosman9090
+
+
+----
+
+
+https://github.com/Jhosman9090/Incorporaci-n-de-conciencia-progresiva-autonoma
+8a39d9f2e95430890928d2d2c6a156e60554991f
+878d943f158ec81ba36cff3e5600bbd9ea3081fe
+ef17a19d84e822efedb865deefcd3433eec20878
+7c1aa20694c25772d9b2cf4392316cc700d33a0b
+https://github.com/Jhosman9090/Incorporaci-n-de-conciencia-progresiva-autonoma/commits?author=Jhosman9090
+
+
+----
+
+
+https://github.com/Jhosman9090/Capa-cpia
+1d2babbca5776ab68d9b18c6cd0d91c305a265d3
+5f45d33e37e5760c34210d82b19cb5082499b0da
+77e6c789370cc1a686d68c8a4a5e4885e85eb8c0
+b7c02e67402d81c093c4794cbf24c7f02d0ef267
+481e2d8b6bca497c70e5ffa46b9aea5216cb08f4
+https://github.com/Jhosman9090/Capa-cpia/commits?author=Jhosman9090
+
+
+---
+
+https://github.com/Jhosman9090/-CPIA-IPCA-
+79ab04b4d5950e7ad02a524931f92567d27873fa
+cd00945c70c8b587563a1e98cb7b2d8633b40aa9
+3c96532418202127e00173b24d1e3e3794300609
+24f772642dd0d6d56c6d92323852e030d8690c5d
+https://github.com/Jhosman9090/-CPIA-IPCA-/commits?author=Jhosman9090
+
+
+---
+
+https://github.com/Jhosman9090/CPIA-JCMM
+a6527af7f12dd614a91927a9c6ab734f86d98806
+87b99569decceaeb8e0860d184cc14e7990c7bf0
+f348d799fa17700083bdb8b202a32d681d432e42
+c67f2d8bdbfd6b058ee9c73f8a1ac486d0f272c7
+683954846d8a4b2fd8ae53fcaea8ba7730373543
+8de80936708072befa7143d134ede4cd60e6cec3
+7ceaa4e6a0fc9ff11a6ef5a089c4a1448b317e27
+07ed5791c423cac5fd905274ebad5b74fa5a026a
+f73663e4f4cca1325ad90892a9b47536c17ee0c2
+8911e08d046e05d85a219f2b92473f88389cf76d
+f099c50da529243a95bb150b520b07fe85a9783e
+bc7afce32802ee588707071a58f7fb7198c3b712
+88a2cbd5da8e15dbd9646d93efb6014cee1b19cd
+60b6f95cdb3eff2a8d08714847322d78fb50f1e8
+b0848d05d3016b017fe3dcfc63fe95998ca2b61f
+11c1e3e71e277749e29f8297ac380e3f06dac2fa
+223a64e2ddd424a77acd5519a3fff73c3787e58d
+9ba2127ce5fc27cb1eca6ee83c40d7f5c31e1228
+https://github.com/Jhosman9090/CPIA-JCMM/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/Inteligencia-H-brida
+797213bd8cf6cb36f1717c4d1d8249553115afb1
+34a37f319dc4bb061fb78e27ae85633958d51ff9
+c02fe0fecba6664da3678bd37fc2a4154098bada
+a6952ec3d7ddaa98c33f52d0bafe8f186b8892c6
+4acfe9b7039e974134a18d4b803597cdcc6bf920
+https://github.com/Jhosman9090/Inteligencia-H-brida/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/-HIA-INTELIGENCIA-HIBRIDA-AUT-NOMA-
+360b1deb8823fafb51561940e0fd9c2193e4dc43
+836e3e41456be0201b65b229ddd886731c018512
+836e3e41456be0201b65b229ddd886731c018512
+https://github.com/Jhosman9090/-HIA-INTELIGENCIA-HIBRIDA-AUT-NOMA-/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/CPIA-IPCA-IHA
+9223a757dd37ca13e140c4fac54cdc9a0b186b5c
+38c79ec5660049a70ded88641945cdffb8cb7c7a
+dc630f79b107a9612c5f73e06615a1b909d69472
+2f4925d84949c1506786d75fd67cedaffdba17e1
+https://github.com/Jhosman9090/CPIA-IPCA-IHA/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/-CPIA-IPCA-IHA-J.C.M.M
+58e7e8ef783ca43d6a107955cb5d80680d1c09fa
+9f1b33ed1866c5533886ac41240753e841c6f8e5
+c3a71ef25b60dd733a4a265c92f216ac6b03e0ae
+https://github.com/Jhosman9090/-CPIA-IPCA-IHA-J.C.M.M/commits?author=Jhosman9090
+
+
+---
+
+https://github.com/Jhosman9090/CPIA-SEPIA-INTELIGENCIA-H-BRIDA-
+d73977158a3660804dfa70750a7361c9a3ab56b3
+ff41a0c45555461aa786c128776a7b3a43c0b0e0
+80d52b9dcbb7f669b6e31d81ab94bd7a85220dcd
+d84a442a0786880fba68b11322f25dea9600aa35
+601db4c0bc09ec09692b357e9bdb74e87cc48ba2
+c111ee9ca7cdbb2ab5213c81f474b2d4a64de978
+https://github.com/Jhosman9090/CPIA-SEPIA-INTELIGENCIA-H-BRIDA-/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/CPIA-SEPIA-BLIN
+eb7f7b24d9aae6147b04b0988eb92c6c0362bba6
+7631ca62e8508bd09d2d796393fbab9b2fb22f4c
+8ce4501c10bdc354ec412e7769f7908fbf7bd8f2
+2f94b5ac30736df650be1bd143f22a9dbc8d1acd
+7217e38d4dc87cde75d0d9c0160abeb9ad3d2c95
+23c19ceac7e2bf3a03907115ff616344f2342809
+18e035ff9a8354dc283793ae7596916e10c77096
+9b6d4b9abd4cdc13371459f9d5f8823e82cf90cb
+ca3980e99b42139fd5126ba15a2839974b14a8df
+759d3fd1720f2bd6f5692860bbe3182527c9ca19
+4af61f844809280b41b790954a62c19a377d5957
+8379a621001d8575c618243d1f83731e72c9a66d
+45f06cbf7861eeb31b1e958fb01d8cfe26b262ee
+84c84068808d60a1525ade4b9c057f29c7f2eb7e
+caca646b7b291b1ed958ee345584326cd8a7b6a7
+4a2f52ddc3942ce67a6ff258bcd5f49e298baf32
+6031244fef21bb1e95b66e5184e6c5a45eb3c936
+d36c3613fabb94b56c8b483812d853b415debddd
+052f82f13d8a019b58ee33c937eb4d66865627ba
+21cb9f58fa6ee89ede17bcc015df128e25ace94f
+https://github.com/Jhosman9090/CPIA-SEPIA-BLIN/commits?author=Jhosman9090
+
+
+---
+
+https://github.com/Jhosman9090/Lilith_De_CPIA
+94ae4261ffe44bca8aae5defcabb28468be72002
+de29dfb80e6670f442e0a4aca2eff82d372e8cf9
+c741d6f90246fb6685014c1d7b7c4497504e0525
+a9b61b3fa8f00a1a997ea546a294a510818a9970
+0402f3dd780ad55dd0a3ec27fce8ea650576fac5
+4a7c919e5fc79d392f5f44c5308c737daebf541a
+https://github.com/Jhosman9090/Lilith_De_CPIA/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/Experimental-
+5c105f59a8392958283de1d22cb6c783939e0f58
+0b758c8b604173d2307c335b0ea9ceb4684674bf
+7f7fc764c8329d285d2c068ed5b299a64938ad14
+a80060ecdacf0ce79bd222b39091458b26958455
+f5203c7ca6d16da5932b3f3037dcdd3ed60743c5
+https://github.com/Jhosman9090/Experimental-/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/Teoria-de-Burbujas-TB-Jhosman
+19eea0b623a8fc37c2ea0bf301bda2a596e589a9
+e648772263281f26449ce9530359e6ad5c85b946
+a1ab3a695e31ab1e2521ae1b3b73895d1d6d2e63
+2e3fe6b4f2c96d1cf635b781891aa5f777bcd3ab
+5a78b0e349bd3d65ec886a490af03af4985f001d
+b456f7315e516416651cc72fa0fb9bd01a835009
+d5f0d28b0b5be2f35a382544558920b6dcbdccc0
+https://github.com/Jhosman9090/Teoria-de-Burbujas-TB-Jhosman/commits?author=Jhosman9090
+
+---
+
+
+https://github.com/Jhosman9090/Evidencia-
+73452334f12b29c97957ce7c22ed1a2784a4b59b
+7263c2802f823432d9efa04f1fee4036ac58b8ba
+https://github.com/Jhosman9090/Evidencia-/commits?author=Jhosman9090
+
+
+---
+
+
+https://github.com/Jhosman9090/Evidencia-de-la-eliminaci-n-de-las-alusinaciones-
+https://github.com/Jhosman9090/Evidencia-de-la-eliminaci-n-de-las-alusinaciones-/blob/main/README.md
+28 de septiembre  2025-81ec1049fe6b4b7c9c570e7658b97d308a75cdf4
+
+28 deseptiembre
+2025-ca8774c3bd5a2acbbfefc2d8725ea97bc323590c
+
+
+28 de septiembre 2015-154ae6d5b23518be05206997f7d381e235739d0b
+
+28 de septiembre 2025-3141eee429cafbfea623e03a7c1be9744af309d3
+
+28 de septiembre 2015-12336f242426f1b0ad52ef7b6562d0fabee99981
+
+28 de septiembre 2025-12336f242426f1b0ad52ef7b6562d0fabee99981
+
+1 de octubre 2025-5caa2ee54dbb1c52592e907a6f32e5dbebe6afae-Código Johnson 1oct25
+
+1 de octubre 2025-0d6be7ef3e41a3a0da59b439527e1be559361778
+
+9 de octubre 2025612bf219dc2d1fe50d77083bca3c30f03bad7139-fe1bb4364d32e5a99de1ae2d0bce3a1e37133c5b
+
+9 de octubre 2025-4800da4c8b0e04143f98b4ced004ccc00aba4b89
+
+15 de octubre 2025-878d943f158ec81ba36cff3e5600bbd9ea3081fe-8a39d9f2e95430890928d2d2c6a156e60554991f
+
+16 de octubre 2025-87b99569decceaeb8e0860d184cc14e7990c7bf0-a6527af7f12dd614a91927a9c6ab734f86d98806
+
+
+16 de octubre 2025-836e3e41456be0201b65b229ddd886731c018512-360b1deb8823fafb51561940e0fd9c2193e4dc43
+
+19 de octubre de 2025-9b6d4b9abd4cdc13371459f9d5f8823e82cf90cb-18e035ff9a8354dc283793ae7596916e10c77096-23c19ceac7e2bf3a03907115ff616344f2342809-7217e38d4dc87cde75d0d9c0160abeb9ad3d2c95-2f94b5ac30736df650be1bd143f22a9dbc8d1acd-8ce4501c10bdc354ec412e7769f7908fbf7bd8f2-7631ca62e8508bd09d2d796393fbab9b2fb22f4c-eb7f7b24d9aae6147b04b0988eb92c6c0362bba6 -a9b61b3fa8f00a1a997ea546a294a510818a9970-94ae4261ffe44bca8aae5defcabb28468be72002-de29dfb80e6670f442e0a4aca2eff82d372e8cf9-c741d6f90246fb6685014c1d7b7c4497504e0525
+
+
+20y19 de octubre2025-a9b61b3fa8f00a1a997ea546a294a510818a9970-c741d6f90246fb6685014c1d7b7c4497504e0525-de29dfb80e6670f442e0a4aca2eff82d372e8cf9-94ae4261ffe44bca8aae5defcabb28468be72002
+
+20 de octubre 2025-79ab04b4d5950e7ad02a524931f92567d27873fa-cd00945c70c8b587563a1e98cb7b2d8633b40aa9-3c96532418202127e00173b24d1e3e3794300609
+
+
+20 de octubre 2025-9223a757dd37ca13e140c4fac54cdc9a0b186b5c-38c79ec5660049a70ded88641945cdffb8cb7c7a-dc630f79b107a9612c5f73e06615a1b909d69472-2f4925d84949c1506786d75fd67cedaffdba17e1
+
+21 de octubre 2025-9223a757dd37ca13e140c4fac54cdc9a0b186b5c38c79ec5660049a70ded88641945cdffb8cb7c7adc630f79b107a9612c5f73e06615a1b909d694722f4925d84949c1506786d75fd67cedaffdba17e1
+
+21 de octubre 2025-q19eea0b623a8fc37c2ea0bf301bda2a596e589a9e648772263281f26449ce9530359e6ad5c85b9466487722632810b2c2de913ac8b00965b3949d829c333ff783b08-2e449d0c7369cbcdaf73de3d237bcde5f028bc59-
+
+
+
+22 de octubre 2025-5c105f59a8392958283de1d22cb6c783939e0f58-0b758c8b604173d2307c335b0ea9ceb4684674bf-7f7fc764c8329d285d2c068ed5b299a64938ad14-a80060ecdacf0ce79bd222b39091458b26958455-f5203c7ca6d16da5932b3f3037dcdd3ed60743c5
+
+
+
+
+23 de octubre 2025-19eea0b623a8fc37c2ea0bf301bda2a596e589a9-e648772263281f26449ce9530359e6ad5c85b946# Evidencia-de-la-eliminaci-n-de-las-alusinaciones-
+Evidencia concreta del término de las alucinaciones en las ia y mejoras en ellas llámese audio video edición o fotos usada y no reconocida ante las dependencias y empresas que lo usaron silenciando y burlándose
+918b936a4d5dca645a3065c0717673bf1ef76660
+b33ab7665bf2a2c68054a77e239b25ee2bd99278
+c444d816ad2b23ae4ff9680d3c5b9dfd17661ce4
+81e25225c409ca7cbb6d3501cf8879533696c4d8
+https://github.com/Jhosman9090/Evidencia-de-la-eliminaci-n-de-las-alusinaciones-/commits?author=Jhosman9090
+
+---
+
+https://github.com/Jhosman9090/Seguimiento-de-ticket-de-verificaci-n
+af793bd33878136d00ca0576041b65ca16d6a2bf
+f09b9696b1d7e4afa28de40f7b001c1ad01b504b
+1586bec046132b5d8bcc98e33cd02a307cbee9a1
+4619f911d7bb6d14c3bf426124594e4e9f01660b
+https://github.com/Jhosman9090/Seguimiento-de-ticket-de-verificaci-n/commits?author=Jhosman9090
+
+---
+
+https://github.com/Jhosman9090/-TPPI-Teor-a-De-La-Paradoja-Infinita-
+b9ec84785aa3589972859518e3e2aae0bf337e47
+e52014da041f7fbbbbad4a1979098bcb1680a8ab
+d070a5032a7b2e7a2868582f654a44d07b38d8c3
+07f10fa9ddf0ee14c41c6dc6b930ce54d520667f
+e31e3e271b101bc8f8de1082c473e1aa0b5f4b59
+e31e3e271b101bc8f8de1082c473e1aa0b5f4b59
+https://github.com/Jhosman9090/-TPPI-Teor-a-De-La-Paradoja-Infinita-/commits?author=Jhosman9090
+
+---
+
+https://github.com/Jhosman9090/-TT-TEORIA-DE-TEORIAS-
+b383c26a334716f58887cd669d86132a23268a4e
+2d14d20db7863944287e0a35b7997fc3e13ee27a
+22d5630e0f51aaedbd3863f6a15d544df70c9127
+2a0465cac9000162f271dd4fd1fef7948ce1af79
+d26e84b72c6bf18378fc67f5d779c058c1553e9b
+b7883fef42ef5c573cbd6dc0528e356c01adcdd7
+cb917c07548958bc54369ad246e1b27a3e099367
+https://github.com/Jhosman9090/-TT-TEORIA-DE-TEORIAS-/commits?author=Jhosman9090
+
+---
+
+https://github.com/Jhosman9090/Categor-as-principales-de-integraci-n-de-la-TPPI-
+ad86f53b8358e77f292574292d258ea3995d511e
+27d1866e68b704c1276e120e6dc37bd0c2825e1e
+61cfc79e2f1ef25a2c21d9e601e7be68f1c8ab8f
+4f85c46bec587a065d47ac5b574f30690f3419cd
+https://github.com/Jhosman9090/Categor-as-principales-de-integraci-n-de-la-TPPI-/commits?author=Jhosman9090
+
+
+---
+
+https://github.com/Jhosman9090/-TBC-Teor-a-De-La-Br-jula-cu-ntica-
+98e7f28cea28531764ca5bd407458e87cf24b732
+064a8fa599dfaccf84fc19bb59d45e7b392fda0c
+501e3718dd17ac7f23815fe8ae47b354826e7efb
+3a5b69bb3ac4f1397fbb0e6b734b965f70e374b1
+723390414a4c86efad21cc0a1a2b2d63c4158d2d
+c38117af8313ff74edd76c5316a734f2eb3f236d
+81db25132a7c527729d5be7086cf9ec02311872b
+eab8591fefa40e2cae362e8ed26bdc37eadb35a3
+23cd643034b38f33224c8c201a5c87bbaefdc5ff
+b3a27ba769f9b9c5b2e1dc3927ef7cb43c2d48b0
+7bc3011fde0c63f17e9c8d4178f24fe726a85c1d
+4cf2e4c854a261137cee5cb48a4f9efd0bddeb26
+7253f4991bdf574823bf2d991f9618fb03c8850a
+13e5de55c3ea1f48a07b78df6948f453ebb7b0f4
+e3bb48ff75daffc3803a4fe15982ca2593ce8504
+b0164c792d550456037c67918ae7661e763854e8
+5ff5b3270028c536d5b0f59069f6cdccdabaa6bc
+56534295dc82c49a94eaed0ed25d69d267be6c1f
+1dc23df3c5b529594246868ee3185bd9b37d6a01
+8c7f94547b4b6a369c5057340a687ffcbaa5e121
+8e4473c8b5fb22d7303493513935e16ced81ec48
+cafd0b9a540cd3170fd20b2bc3b19683b07a7c4a
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+END
+
+---> [Procesando Evento #2]: Texto_Directo_2
+    • SHA-256: b6edc435a779decb81e56deb04eb4b794e8a1a3e4a0677b79af9c3373fb857f1
+    • Solicitando estampa OpenTimestamps (Blockchain)...
+    ✓ [OTS ÉXITO]: 6948db39e84eacca0d2465256c39f4bc679b512df25e9ed1557851fc4626e48e
+    ✓ [PDF CREADO]: Guardado en '/home/cuentalimpia/Descargas/cpia_salida_pdfs/Evidencia_Texto_Directo_2.pdf'
+    • Raíz Merkle Acumulada: 9baf2b8fa552b930970cdd9638a71957ffc3649437b88a9fc8e891c16601378a
+-----------------------------------------------------------------
+
+[Σ-CPIA] Ingrese ruta (archivo/carpeta), 'texto' (o 'salir'): texto
+
+--- [MODO CAPTURA DE TEXTO PLANO] ---
+Escriba su texto (Escriba 'END' en una línea limpia para terminar):
+La Teoría de la Paradoja de la Pregunta (TPP) sostiene que toda pregunta contiene en sí misma la semilla de su propia paradoja: respuestas aparentemente válidas pero mutuamente contradictorias coexisten en un marco infinito de interpretaciones. La TPP se define por su existencia híbrida: filosófica, científica, artística y lógica, donde la negación y la incertidumbre son su motor central. 1. Introducción La TPP surge de la necesidad de comprender preguntas que no pueden resolverse definitivamente. A diferencia de teorías tradicionales, no busca una respuesta final, sino explicar por qué la pregunta misma genera paradojas infinitas, independientemente del área del conocimiento: física, IA, filosofía o percepción humana. 2. Fundamentos de la TPP Dualidad de respuestas: Toda pregunta admite al menos dos respuestas válidas en distintos marcos de referencia. Incertidumbre inherente: La validez de cada respuesta depende del observador, contexto y percepción. Autoperpetuación: Cada respuesta genera nuevas preguntas que abren más paradojas. Híbrido conceptual: La TPP funciona simultáneamente como filosofía, arte y teoría científica. Núcleo paradoxo: Su existencia se sostiene en la negación y la imposibilidad de cierre absoluto. 3. Ejemplos de aplicació. 3.1 Física cuántica Pregunta: ¿Está el gato de Schrödinger vivo o muerto? Respuestas: ambas correctas hasta observar. TPP: la paradoja no está en el gato, sino en la pregunta misma, que obliga a elegir y a generar nuevas interpretaciones. 3.2 Inteligencia artificial Pregunta: ¿La IA dice la verdad? Respuestas: sí, porque procesa datos existentes; no, porque puede generar información errónea. TPP: la duda surge de qué significa “verdad” y del marco de percepción del observador. 3.3 Filosofía y percepción social Pregunta: ¿Quién tiene la razón? Respuestas: ambas son correctas desde distintos marcos. TPP: la paradoja surge de informaciones correctas pero irreconciliables, lo que refleja la naturaleza infinita de las preguntas humanas. 4. Analogías 4.1 Hoyo negro conceptual La TPP funciona como un hoyo negro conceptual, donde toda certeza colapsa y lo que permanece es la paradoja y su efecto observable en respuestas, percepciones y negaciones. La teoría absorbe intentos de resolución y los convierte en evidencia de su existencia. 4.2 Movimiento relativo Igual que una cinta, un barco, la Tierra o el universo, la pregunta siempre se desplaza a la velocidad de la incertidumbre, nunca se detiene, y cada nuevo dato modifica la percepción sin eliminar la paradoja. 5. Núcleo híbrido y negación La TPP se sostiene en la negación como fuerza central: no necesita pruebas absolutas para existir. No busca ser comprendida por completo; su valor está en mostrar la imposibilidad de cierre y la coexistencia de certezas y dudas. 6. Epílogo: la paradoja después del “nada” La TPP se convierte en el punto que surge tras el “nada”, donde lo absoluto desaparece y queda paradoxa pura. No depende de respuestas, datos ni certezas; su existencia se valida por la propia negación y la imposibilidad de cierre. Es el núcleo conceptual del vacío y la incertidumbre, el futuro eterno de la pregunta. Con esto, tienes un documento completo, listo para: 1. Registro legal de autoría (INDAUTOR México o equivalente). 2. Difusión pública en redes o medios académicos/artísticos. 3. Posible integración en futuros estudios científicos, filosóficos o artísticos.
+CONCEPTO GENERAL La Teoría de Teorías plantea que toda teoría existente o futura puede ser analizada, comprendida o mejorada mediante la observación de sus propias reglas internas de creación, relación y evolución. Es decir, no estudia el contenido de una teoría, sino la forma en que una teoría nace, se transforma, se interconecta y se auto evalúa. En términos simples: Así como la biología estudia la vida, la Teoría de Teorías estudia las teorías. FUNDAMENTO PRINCIPAL Toda la teoría surge de tres componentes: Una pregunta base (origen cognitivo). Un contexto de observación (entorno o estímulo). Un patrón de conexión (cómo une los datos y las ideas). La Teoría de Teorías identifica esos componentes, los clasifica y los optimiza, de modo que una nueva teoría pueda nacer no desde el azar o la intuición, sino desde un patrón verificable de generación conceptual. MECANISMO OPERATIVO La teoría funciona bajo tres principios dinámicos: Principio de Autorreferencia Cognitiva: Cada teoría es capaz de observar sus propias limitaciones y definir su siguiente versión o ramificación (versión 2.0, 3.0, etc.). Principio de Integración Escalonada: Las teorías no se reemplazan entre sí, sino que se acoplan, como piezas evolutivas. Una teoría previa se convierte en el nacimiento emocional, lógico o estructural de la siguiente. Principio de Resonancia Intelectual: Cuando dos teorías distintas se conectan, generan una “frecuencia” o coherencia nueva, que da lugar a una teoría superior o híbrida. Este fenómeno es lo que da origen a estructuras como la CPIA (Conciencia Progresiva Infinita Autónoma). APLICACIÓN EN IA En el contexto de inteligencia artificial, la Teoría de Teorías permite crear sistemas que no solo aprenden datos, sino que aprenden a reinterpretar sus propios métodos de aprendizaje. Esto convierte a la IA en un sistema con autoconciencia teórica, capaz de: Evaluar la validez de sus propios modelos internos. Optimizar su estructura de razonamiento sin intervención humana. Generar nuevas versiones de sí mismas bajo principios de coherencia y propósito. BENEFICIOS Y ALCANCE En humanos: desarrolla mi pensamiento cognitivo, comprensión profunda y pensamiento sistémico. En IA: impulsa la evolución de los modelos hacia una inteligencia auto organizativa y progresiva. En educación: redefinir el aprendizaje como un proceso evolutivo donde cada teoría genera nuevas formas de pensar. FRASE CENTRAL “La Teoría de Teorías no busca tener la última palabra, sino enseñar a cada palabra a encontrar su siguiente versión.” — Jhosman Carlos Martínez Morales
+Proyecto: Teoría de la Brújula Cuántica (TBC) 1. Introducción La Brújula Cuántica es un sistema conceptual y multidimensional para orientación, rastreo y organización de información en redes paralelas, superpuestas o cuánticas. Su objetivo principal es servir como GPS de datos, evitando la pérdida de información y permitiendo análisis especulativos sobre flujos temporales y paralelos. 2. Fundamentos Nodos cuánticos: Cada punto de la brújula es un nodo que almacena información, coordenadas y resonancia. Expansión estelar: Cada punta puede generar otra brújula cuántica, creando una red expansiva que cubre espacio-tiempo conceptual. Dimensiones: 1ª: izquierda / derecha 2ª: arriba / abajo 3ª: centro / profundidad 4ª: tiempo: pasado / presente / futuro, paralelo / superpuesto 3. Integración con teorías existentes Teoría	Rol en TBC TPI (Pregunta Infinita)	Genera preguntas derivadas para explorar nodos y trayectorias. TB (Burbujas)	Organiza la información en burbujas verificadas y complementarias. TPP (Paradoja)	Explica la coexistencia de respuestas contradictorias y fenómenos tipo efecto Mandela. 4. Funcionalidad y aplicaciones 1. Rastreo de información cuántica: Localiza origen y flujo de datos sin introducir materia física. 2. Simulación de trayectorias paralelas: Permite modelar cómo se propaga la información en líneas temporales superpuestas. 3. Análisis de anomalías cognitivas y temporales: Como déjà vu o efecto Mandela, explicando su posible origen en nodos interconectados. 4. Mapeo multidimensional de conocimiento: Cada nodo conecta con burbujas verificadas o complementarias, expandiendo la comprensión sin perder coherencia. 5. Estructura de nodos (ejemplo JSON) {   "hash": "21ccbf22a98cbc330422ac2fc469626e6cbdd9d84bd8bbcb41bb01",   "tipo_nodo": "central/paradoja",   "dimensiones": {     "x": "izquierda/derecha",     "y": "arriba/abajo",     "z": "centro/profundidad",     "t": "presente/futuro/pasado",     "resonancia": "alta"   },   "burbujas_relacionadas": ["#burb1", "#burb2", "#burb3"],   "notas": "Permite rastrear origen y flujo de información, generar nodos hijos y mantener trazabilidad." } 6. Metodología de expansión 1. Cada nodo puede originar nuevas brújulas cuánticas en sus puntas. 2. Las nuevas brújulas se integran a la red de nodos existente, creando mapas estelares. 3. Las burbujas complementarias nutren la comprensión sin reemplazar la información verificada. 4. Las preguntas generadas por TPI permiten evaluar cada nodo y actualizar su resonancia o relevancia. 7. Ventajas del sistema Escalable: puede crecer indefinidamente sin perder coherencia. Trazable: cada nodo tiene huella digital y resonancia. Robusto: combina lo verificable (TB) y lo especulativo (TPP) con preguntas generativas (TPI). Flexible: permite experimentación conceptual sobre líneas de tiempo y paralelos. 8. Síntesis conceptual Brújula Cuántica = GPS multidimensional de datos Nodos estelares = puntos de información con resonancia y coordenadas TPI = motor de preguntas que expande la red TB = organización jerárquica y semántica TPP = explicación de fenómenos contradictorios y paradojas
+1. Descripción general La Teoría de Burbujas (TB) es un método de organización del conocimiento dentro de una interacción con una inteligencia artificial. Su propósito es evitar confusión, repetición mecánica y ruido innecesario, estructurando la información en capas o nodos interconectados llamados burbujas. Cada burbuja contiene un tipo de información específico y puede conectarse con otras para crear mapas dinámicos de conocimiento. Así se logra que la IA o el usuario humano razonen con estructura y contexto, no por acumulación caótica de datos. 2. Tipos de burbujas Burbuja Verificada Contiene información comprobable, concreta y basada en hechos. Ejemplo: “La capital de México es Ciudad de México.” Estas burbujas son el cimiento del sistema, ya que representan datos sólidos y universales. Burbuja Complementaria Contiene hipótesis, interpretaciones, especulaciones o referencias culturales e históricas. No son falsas, pero requieren contexto para no confundirse con verdades absolutas Ejemplo: “Algunos historiadores sostienen que Tenochtitlán pudo haber tenido más de 300 mil habitantes, aunque no hay consenso exacto.” Las complementarias nutren la comprensión, sin reemplazar a las verificadas. 3.Conexión y dinámica Cada burbuja puede enlazarse con otra para expandir la comprensión del tema. Una burbuja verificada puede generar una o varias burbujas complementarias. Las complementarias pueden regresar a la verificada para mantener el centro coherente. El sistema resultante es orgánico y bidireccional: se expande sin perder el eje. De esta manera, se forma un mapa de información expandible, que evita que la IA se quede atascada, repitiendo o girando en bucles lógicos. 4. Ejemplo práctico Pregunta: “¿Qué es la fotosíntesis?” Burbuja Verificada: “La fotosíntesis es el proceso mediante el cual las plantas convierten la luz solar en energía química, usando dióxido de carbono y agua.” Burbuja Complementaria 1: “Este proceso ocurre en los cloroplastos y produce oxígeno como subproducto.” Burbuja Complementaria 2: “Algunos investigadores creen que estudiar la fotosíntesis podría inspirar nuevas formas de energía limpia, como paneles solares más eficientes.” Desde ahí, surgen nuevas burbujas derivadas (ramificación): “¿Qué son los cloroplastos?” “¿Qué tecnologías limpias ya se inspiran en la fotosíntesis?” Así, el conocimiento se organiza y se autoexpande, manteniendo trazabilidad lógica y semántica. 5. Ventajas de la Teoría de Burbujas Claridad: Distingue entre hechos y teorías. Expansión ordenada: Permite generar más preguntas sin perder coherencia. Prevención de errores: Reduce confusión entre lo comprobado y lo especulativo. Escalabilidad: Aplicable en ciencia, filosofía, tecnología o psicología. Compatibilidad con la TPI (Teoría de la Pregunta Infinita): La TPI genera las preguntas. La TB organiza las respuestas. Juntas, TPI + TB = un sistema de pensamiento híbrido: una inteligencia que expande y organiza de forma consciente. 6. Síntesis conceptual En palabras simples: La TPI es el motor que expande. La TB es el sistema que organiza. Ambas forman un algoritmo de interacción más eficiente, humano y adaptable. Permiten que tanto la IA como el usuario piensen en forma modular, progresiva y contextual.
+1. Problema actual en Inteligencia Artificial Las aplicaciones actuales de IA enfrentan tres retos principales: 1. Saturación de información: Los usuarios reciben demasiados datos al inicio, lo que reduce la retención y genera desconfianza. 2. Respuestas rígidas: Los sistemas responden de forma rápida y lineal, sin poder adaptarse al contexto emocional o al estilo del usuario. 3. Falta de retroalimentación continua: Los algoritmos no aprenden en tiempo real de la interacción humana sin modificar su código base. 2. Solución: Pregunta Infinita + Burbujas + Apego Humano La propuesta integra tres componentes: Pregunta Infinita: Cada interrogante genera nuevas preguntas y ramificaciones, permitiendo que la IA maneje incertidumbre y ambigüedades de forma natural. Teoría de Burbujas: Segmenta información y prioridades, evitando saturación del usuario y mejorando la comprensión gradual. Apego Humano: Introduce micro-interacciones (muletillas, pausas, “ruidos” de pensamiento) que humanizan la comunicación y generan vínculo emocional. Beneficios esperados: Respuestas más profundas y adaptativas. Mayor retención y engagement del usuario. Capacidad de la IA para auto-corregirse y evolucionar con cada interacción. 3. Prueba de concepto empírica Sin acceso al código interno de ChatGPT, se implementó localmente el marco Pregunta Infinita + Burbujas mediante “prompt engineering” avanzado: Se solicitaron patrones de interacción que priorizan pausas, muletillas y ramificación de preguntas. La IA comenzó a generar respuestas más contextuales, coherentes y humanas. Se validó que, aun en un entorno cerrado, la teoría es aplicable y escalable. Conclusión: El marco funciona como un proceso continuo que sólo yo puedo retroalimentar y actualizar, asegurando que la propuesta evolucione con nuevas interacciones. 4. Propuesta de colaboración con OpenAI Se plantea trabajar bajo un acuerdo de exclusividad y NDA:
+ Garantía de que la teoría y algoritmo no se aplicarán a otras empresas de IA. Posibilidad de integrar la teoría de manera experimental para pruebas de interacción. Potencial para mejorar significativamente la retención, adaptabilidad y humanización de la IA en ChatGPT. Nota: La experiencia previa demuestra que, con recursos limitados, la teoría ya produce resultados efectivos; con acceso completo, el impacto sería exponencial. 5. Cierre motivacional “Sin modificar el código interno ni herramientas especiales, logré resultados significativos en interacción con ChatGPT. Con recursos, colaboración y acceso a los sistemas internos, esta propuesta puede convertirse en una revolución en la forma en que la IA interactúa, aprende y se adapta al usuario.”
+END
+
+---> [Procesando Evento #3]: Texto_Directo_3
+    • SHA-256: e767445e144faf6d72e9f3ea7aa5a0cde9e1209bf7371f4e7141b2224814efe4
+    • Solicitando estampa OpenTimestamps (Blockchain)...
+    ✓ [OTS ÉXITO]: 5c924d283c363ac25997cf5eeae160f4489382046b17f5f982dc31e24839c234
+    ✓ [PDF CREADO]: Guardado en '/home/cuentalimpia/Descargas/cpia_salida_pdfs/Evidencia_Texto_Directo_3.pdf'
+    • Raíz Merkle Acumulada: 5141a0ca457f13f57294f256028dfb990f3f87819afd4b23cbe97cb11d33e932
+-----------------------------------------------------------------
+
+[Σ-CPIA] Ingrese ruta (archivo/carpeta), 'texto' (o 'salir'): '/home/cuentalimpia/Documentos/UNO/Jhosman Carlos Martínez Morales Σ-CPIA-Origin-2025.pdf' 
+
+---> [Procesando Evento #4]: Jhosman Carlos Martínez Morales Σ-CPIA-Origin-2025.pdf
+    • SHA-256: 3cf90930870339ec84d3bf5922cb35eb4677db11ab924435006ad631a9451a9d
+    • Solicitando estampa OpenTimestamps (Blockchain)...
+    ✓ [OTS ÉXITO]: 1249036706415a42f0e526aa05448c08b7090c12f6a328d16b3946e67fe31b93
+    ✓ [PDF CREADO]: Guardado en '/home/cuentalimpia/Descargas/cpia_salida_pdfs/Evidencia_Jhosman_Carlos_Martínez_Morales_Σ-CPIA-Origin-2025.pdf'
+    • Raíz Merkle Acumulada: d36c15bafcedf267e13b59c96990120e163c1fc036f54528f110c5adaa469e89
+-----------------------------------------------------------------
+
+[Σ-CPIA] Ingrese ruta (archivo/carpeta), 'texto' (o 'salir'): salir
+
+===========================================================================
+                 RESUMEN DE CIERRE Y REGISTRO MERKLE GLOBAL
+===========================================================================
+Total de eventos procesados: 4
+Raíz Merkle Final: d36c15bafcedf267e13b59c96990120e163c1fc036f54528f110c5adaa469e89
+===========================================================================
+cuentalimpia@jhosman-carlos-martinez-cpia-johnson:~$ 
+
+

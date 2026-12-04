@@ -1,0 +1,1236 @@
+{
+  "autor": "Jhosman Carlos Martínez Morales",
+  "timestamp_cierre": "2026-12-04T21:28:18.736726+00:00",
+  "total_eventos": 40,
+  "raiz_merkle_final": "3ecf2fe939ff49799c5850eeecc2131f8b2a825b0a93c0b701c385ca700f7d14",
+  "esquema_eod": {
+    "esquema_orientacion_dinamica": {
+      "vector_intencion_semantica": {
+        "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+        "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+      },
+      "heuristicas_orientacion_no_ancladas": {
+        "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+        "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+        "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+      },
+      "matriz_posibilidades_dinamicas": {
+        "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+        "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+        "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+      }
+    }
+  },
+  "eventos": [
+    {
+      "timestamp": "2026-12-04T21:15:26.116531+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "676d92ebed25e2f5cac96255571a1de5d313c53c6265aba7efe9f901cadaa3b3",
+      "esencia": {
+        "archivo_nombre": "pre_firma.md",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "e0e2ac45ac9c1a45847cb6219e21712ebab853de8e3ad4ac54daf66a00db8680",
+        "ots_sha256": "f31dba82a39afba7ae5dd239b8db65da2d1a5793341cfd529ecfc2d9e9f57fe9",
+        "secuencia_num": 1,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:17:08.268228+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "e7ecaa4c0f54c3b26361b1a4443f99597e0940ac44d5a20fff0fcedb8b43d3f8",
+      "esencia": {
+        "archivo_nombre": "MD5.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "fb7c92a3f027dfa1a07a4842a4cc076fe85123f754e563099196961d1a4f5bd3",
+        "ots_sha256": "b12cd816006fb7f41049211cf4e24a218bf79143930b57de5be4f69047206290",
+        "secuencia_num": 2,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "fda87b92fa8eae04b8c4715edc4168e7"
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:17:50.519204+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "311e57995d4070606505f28608728a04b1acb270d6a6e30e248c8b83371ce9ae",
+      "esencia": {
+        "archivo_nombre": "SHA-1.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "d95d0a98bc41a9fec1a77cd9b1fba09062430e0d2985cc0be4f032cc0a3c0784",
+        "ots_sha256": "9f155c2bfa4adf43bf1fcdbb849b3ebaadecaee9dd53809c07a7874a95aecff2",
+        "secuencia_num": 3,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "9efc8fab90700853354dc993064dede798f203d2"
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:18:42.047643+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "2c8a3b9f30afeeaaa8cc32bd805b42739ade52d73b8bd5fe62c3d20dcf8233fb",
+      "esencia": {
+        "archivo_nombre": "SHA-224.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "8ac79e809d9bd79ef88b3d01fea977fbcfaea1c14e400945429a6395969e4020",
+        "ots_sha256": "69436db2935e1ab01c94f75a80fedb271631f236a9ed28854953ac0d675370e3",
+        "secuencia_num": 4,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "8c2af6ef750d9536143958313df58c3e39115bef13f479e00015ce03"
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:19:18.998505+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "f10404cd5e826f8e9e1dc4d1b0c3622af706e66d16e3ac1cb5eb5ec2fbd46b65",
+      "esencia": {
+        "archivo_nombre": "SHA-384.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "c3cb1e0110e8817695e67f836c52830dda1994ff68a0466ef53c1ca4a13e9737",
+        "ots_sha256": "b9b5475d4c449faefbf1f8e48c11b94d5f6d1b2ebf328f7b65baa27df7af269a",
+        "secuencia_num": 5,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "79ee5cdb91e23ecc501670a81ffb6a0f3545c8a6f1f86d4731802b1d59f1..."
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:20:03.134961+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "9e92edb80043c324fb6d835356f629f6e1455e58a7b3e8bdeafc9ffb4b80e50f",
+      "esencia": {
+        "archivo_nombre": "SHA-512.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "01c1e5fd3d606818e1c81142f31cdaf0ea913a88f767c038348ab877dc1dcaac",
+        "ots_sha256": "c0afd5034e90c273ca3742696e625afcfb8abeb24f0b89a096ca10598aeeca61",
+        "secuencia_num": 6,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "cdc1f51cefd8ac9092fffa4fd67edef041d11642128c9f51a37089fb8d0e..."
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:20:48.394050+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "931749260ab4386ec8f7cc785fcf0742b86f22436d47d3ec4b1a8668a1cf0b55",
+      "esencia": {
+        "archivo_nombre": "SHA3-256.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "45e288eeb54b65c0bf68e1278901cdcbccb66bf8e5d7f268bcb0de1170d996fe",
+        "ots_sha256": "43140f5979f04580fa5f97eca4a738643def95296a60871982fd6b238814b831",
+        "secuencia_num": 7,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "b79ad1e5761c0e9f1fe7c51cf2e3e13819b271ec27ce61ae132a10a73152..."
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:21:45.629928+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "d207e48a0091fe39a6cb138e493740c489b9e227c10fd84d60bec7f5d94dda2b",
+      "esencia": {
+        "archivo_nombre": "SHA3-512.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "a6fefdb275ebfb00c638565c81d404105763850fd4fd65e74544d195b6954d0a",
+        "ots_sha256": "bb2c8642312f7162afad36aae622318eae89f030feb4fce5a1f0b83587107dee",
+        "secuencia_num": 8,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "1a6433820579d32f0ada6fa8bae8ca665384bc1b643238aa7717f1491c04..."
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:22:42.151830+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "3c143f73c1b3e6a5b14cafa6f93af4dad65bdfb5e785aa2d1c61c7be45f911c1",
+      "esencia": {
+        "archivo_nombre": "BLAKE2b.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "d4488d4ea6aa1492175c33a9fca28be372f4de5bdffdaf35aaf506bb2970f0f6",
+        "ots_sha256": "e54233dafb2d40355914b45e0b0430a8ecdf8bac2652c61db6a80000ec80b1cc",
+        "secuencia_num": 9,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "defed2dd69fe3051db047ed5be8f9639755d0bb7a2d8c822b1bb9ec"
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:23:39.477300+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "d2532a4aae0918d58a80c24a70c8efc1f977f957afc51652c85493463205c093",
+      "esencia": {
+        "archivo_nombre": "commits_de_github.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "9e597377248eef097ac8d1c0a85208b6b6cdce1192622796ad381dd1686bdbac",
+        "ots_sha256": "58c348d9a81a9a223f5b98a06f7da40c640fa8143a0ba3a042f9c95a179b59fa",
+        "secuencia_num": 10,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "b3db75520419bbbb35b7a492e2fced9631033b73"
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:24:20.285325+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "ea6b5cb50704bb0d92b93921c18205fd8b0618f0823e4dfc11f0e0e0f55f671b",
+      "esencia": {
+        "archivo_nombre": "Jhosman9090.md",
+        "tipo": "TEXTO_PLANO",
+        "doc_sha256": "43f570ead6d7414da7b233a8b2a9cec5cab6e33b4cd40155c8ddbcd43a5b63f4",
+        "ots_sha256": "5b5a3a46f7bef7992a66cdfecefd72af39df8e300764d599e46e5bab4b319bc0",
+        "secuencia_num": 11,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        },
+        "preview_texto": "https://github.com/Jhosman9090/Enlaces-de-pruebas-/commit/b3..."
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:24:48.471050+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "7c397e10c51d6b54f2247670bd4f46fbb03e2a33b78e7f719a7b35af2a13bad6",
+      "esencia": {
+        "archivo_nombre": "01_CORREO_YOZMAN_9090",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "d8536dcd633f3b20b7f57713bfea875912a86bcddf8abfec018cb171b0f3d2e4",
+        "ots_sha256": "1563592fdb168ec104a3e64beecc83fa487a914042601c1b26e641c6aca1a4d0",
+        "secuencia_num": 12,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:24:57.834403+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "1dbb135e45914efc3e76a3e2abd1cdc0e63327130414cf4d07b1e42795e437ba",
+      "esencia": {
+        "archivo_nombre": "02_PDF PATENTE.pdf.eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "015080d40eb6e029b8e557e41b17c9ae74efbe4f6fb3ebc95b4a39d56b8b8c7a",
+        "ots_sha256": "fef9c04078d05a2843e457a0508d2143f8a758ff046144a44636f0175abad3d9",
+        "secuencia_num": 13,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:03.118552+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "74a1ee2d985146919a582f96d6ee95eec9187ec01f926a2bd72c6299e085f545",
+      "esencia": {
+        "archivo_nombre": "03_PDF PATENTE.pdf",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "d4c6ae355326e68220e867250c692badf88a8dcd2da720bde9f1d1785d7480bd",
+        "ots_sha256": "bfa435b49b5ecf51b2679cc885bb48e8aab794b06904a30a812bca85fd19c991",
+        "secuencia_num": 14,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:10.219718+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "cf826a35c576086690409fe79be1703198ada8060b5c9f5a72d35d4b8ef780ab",
+      "esencia": {
+        "archivo_nombre": "04_ENLACE",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "fd9ad93d2380222fe513eca457bae8692fa0eeb0fe8ebc2d0706981bc600ebdc",
+        "ots_sha256": "a2608a4596b94dee5cc06b4f608107a42f67e0744bfff57b7bd0d4e00a2350f6",
+        "secuencia_num": 15,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:17.632380+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "cc8e2523f0fb5daaef43490ce84eb35448765a1e64d090437664e6f2a6671e77",
+      "esencia": {
+        "archivo_nombre": "05_CAPTURA_DE_PANTALLA.png",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "2412ba9a45b7a439dc0c7051c44ab4a6a581b85f8ef67be32db84a0c9f5077af",
+        "ots_sha256": "47d30bbd74f6617bc971d20a9e8478a1e9a19fe84e80b503d13c29686d3e1d3d",
+        "secuencia_num": 16,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:25.012558+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "a06bacaf62e52fd906bba229225f4c5f98bfc9015f46487667ccb9fcf051f33a",
+      "esencia": {
+        "archivo_nombre": "06_CORREO_AMERICANO",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "7f80ae8c5309aa6c013db0e2bded0f590811a66952c1d1c5b1401b8dc8fc28cd",
+        "ots_sha256": "002d5e42f8aab91322014166562c20d7bd1f445793dc59a03d52168cd2bfcf8a",
+        "secuencia_num": 17,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:31.036393+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "062a25b6d91755c3b60b5d8097e2911ae3eab0473256d7e50e959e4c9c6249af",
+      "esencia": {
+        "archivo_nombre": "07_[GitHub Support] - Asunto_ URGENTE_ Solicitud DMCA – Revocación inmediata de derechos de autor (TPI, TB, TT).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "2be1479e8007862b7c34d62960026455fea43d10753b061f4c5166bf25fa14cd",
+        "ots_sha256": "a519c5b73aa550578abcffb9534cf1754ff46a6bb983447faa331805be5fe270",
+        "secuencia_num": 18,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:37.706598+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "7189188224498bac20da698d9337743453b54ba561d92ef29627c44ec5216548",
+      "esencia": {
+        "archivo_nombre": "08_PORTAPAPELES",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "a4bc9e255c8e16f44f8f138bbb6e7f770342496e838df85fa5c99318815917ba",
+        "ots_sha256": "103e43a67f81176443382e068782535556b13120a25ea4975ef3ac3e571e9f9b",
+        "secuencia_num": 19,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:43.164118+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "55341c1879cc7f8cc5c2cac0a2e2b92ff68e1f2339fd44edaaf1e8f3eb4c23b8",
+      "esencia": {
+        "archivo_nombre": "09_Captura desde 2026-12-02 11-34-36.png",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "f92fbda623f2d2d906848d1bd839d54737d1eb22465bcdf92a7728c92b8935b3",
+        "ots_sha256": "527dfbaa3306de2338c30610f80e305d1881d940754803a06bd6ec5390e4be38",
+        "secuencia_num": 20,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:50.196984+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "fed2bc266cdaac8c9c7abbb978a2da9ba95417766cd12310fb6787719d4e2a70",
+      "esencia": {
+        "archivo_nombre": "10_ENLACE",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "a9b6d0d344f1fabbf22ae4543e0101a1a452f3559d42ae66496c3691d2391ab9",
+        "ots_sha256": "fac8f9a4cc7336bea3b6f72ed29ae6e8821fc1a4a0e0e9219f9da5076bdbeb88",
+        "secuencia_num": 21,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:25:55.546426+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "c8c91abb8455d167868b590af13460c971290d27504e7f0acdc67561d806c44b",
+      "esencia": {
+        "archivo_nombre": "11_PORTAPAPELES",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "5247f139118a3d7c40728ef8365c0fc30f6c971c76eb3a213370ec0d735bc884",
+        "ots_sha256": "691d465fa5c89b39785076ef8c28bbe15df0b77502c8eac2391c51390f5d3c1a",
+        "secuencia_num": 22,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:01.563037+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "94a6735ce7d7470f3c923c03b4493abd86c4dbbe92444fcb096c15027875a234",
+      "esencia": {
+        "archivo_nombre": "12_Captura desde 2026-12-02 11-40-36.png",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "d534960317e009e606b79713ab34175c1232a69fd551fee3f8d8dcb7a7b3e960",
+        "ots_sha256": "1c104bb3073ef6a2ba8981d57e1c4245a495c74798ae011cf5ca6dc5baf17449",
+        "secuencia_num": 23,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:08.828539+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "af3190f2009a502645d8bea476366fd02dabedcfef4b0267ef8f8170f83f105e",
+      "esencia": {
+        "archivo_nombre": "13_Asunto_ Seguimiento URGENTE – Solicitud DMCA ID 3857741 – Revocación inmediata de derechos de autor (TPI, TB, TT) (#3857741).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "8dd7cbb2f688521a1ba9ff421ca721867084e9b15f87818ed7a6c9d68edba81e",
+        "ots_sha256": "f7c17764d37d737c78576fd2e809ec43d56968ee620b272bcb088e7936bbf8fa",
+        "secuencia_num": 24,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:18.869392+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "bc9ad78292b1230fe1f1f65aae7d720df148fa5448a33837eb26d0c6c25d801c",
+      "esencia": {
+        "archivo_nombre": "14_Asunto_ Seguimiento URGENTE – Solicitud DMCA ID 3857741 – Revocación inmediata de derechos de autor (TPI, TB, TT) (#3857741).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "311cb1aa97b47d7bf2e1ea29f05a679167d77df11c1983e3dc57e8a471c7f436",
+        "ots_sha256": "a6e179da1214f465f528a94653e707d57b6cc57da2ef96921fd8857f9a70afca",
+        "secuencia_num": 25,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:27.277399+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "f920cb3f97f1a6059e9361be9f14d976a8bbb3614b93150ae3aa6148599310ac",
+      "esencia": {
+        "archivo_nombre": "15_PORTAPAPELES",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "8c7d95d29f6536d38baa82522c0f54b207e285433c75471cf865036d65dd0761",
+        "ots_sha256": "7aed53327ca30ad4fc03746e1036e1d41ca5f2d2889d006a86316aac35a39d70",
+        "secuencia_num": 26,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:37.511095+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "64a0db9e91b577280b4189b8265b1364fa83266a89f336db8f9db30d073861df",
+      "esencia": {
+        "archivo_nombre": "16_Screenshot_20251024_012750.jpg",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "ff3b1c0332fd626b6d413f540ed1a75627b4c7990ea714f448ea7d9cd79feaa5",
+        "ots_sha256": "97669ef3775b07e2ceac66ac64931fbcea38a16910a3a944df9362fad5958c7d",
+        "secuencia_num": 27,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:42.951825+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "bb6abc6e6d6422108931ebb9e0a6e2cc2bdfb8b966b8380a5c16b1b98711d58c",
+      "esencia": {
+        "archivo_nombre": "17_Screenshot_20251024_012930.jpg",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "686c82ff7eab53a5798a0bfa249bbffa2324981d370c3441a1b46df39af206d6",
+        "ots_sha256": "3ade3707ed6b76cf5de3b074040740272a0b8b99bcb93bc81b467fe361cc04a9",
+        "secuencia_num": 28,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:49.998659+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "37c8d63a80ff1a3e678f39ff7b3400fea88839a9c1eb1cd12aa8f36e216ab14e",
+      "esencia": {
+        "archivo_nombre": "18_Screenshot_20251024_012930.jpg",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "686c82ff7eab53a5798a0bfa249bbffa2324981d370c3441a1b46df39af206d6",
+        "ots_sha256": "7012b68b7e654f73213fda209ce9a19cbb58458024de882121720cc518c78ad2",
+        "secuencia_num": 29,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:26:55.353246+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "d4d3b63355cbbee8e1eed6aee884062d3cb6660d36acc5a349b5a0c14b9aba76",
+      "esencia": {
+        "archivo_nombre": "19_Captura desde 2026-12-02 11-53-03.png",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "d06a15109bd627b0a5c5919b445a41165371c16ab61a14bad49abf35cfe0067c",
+        "ots_sha256": "6813fd0865b11849b12c1e2c001f7ef726099f80199e8cd5af4ad3a52089c8b2",
+        "secuencia_num": 30,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:01.296067+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "2c96320abaeb19607303b3ffe9733ef9c1119432d9ec1e252ac32981da20ee8a",
+      "esencia": {
+        "archivo_nombre": "20_CPIA - INTELIGENCIA HÍBRIDA AUTÓNOMA.eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "a4620fe223dbf3f210cfc8af5cc4b32427f2c7a697e3fec448828932880e075c",
+        "ots_sha256": "e1e48524c59e519a8f5593eb62e837a05d8e895b205d04bb940ed4f8507bccaf",
+        "secuencia_num": 31,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:12.121163+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "0258f0d96353b5514229840472852efd373b9aad1290e3ca5491c409c2f5c98d",
+      "esencia": {
+        "archivo_nombre": "21_CPIA - INTELIGENCIA HÍBRIDA AUTÓNOMA(1).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "f8428eace22b1eaaf12b9e833e35b20633fc8e098694cae07c556802a7478002",
+        "ots_sha256": "e5327b8e01e13711702f25dbdea834bbebed14f7064502976a4b1bcd9d3c062a",
+        "secuencia_num": 32,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:19.291377+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "c15df1d012a6b75e57bcabc1ca18ce3e62eac138a5dcbad87a3e04aa0b3a3d2a",
+      "esencia": {
+        "archivo_nombre": "22_CPIA - INTELIGENCIA HÍBRIDA AUTÓNOMA(2).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "52c48e7f5225e494f4e4890e62c924765ca8df3ddecf609da65d7d86ecc1fa20",
+        "ots_sha256": "5a22344d8af0cafea3581e508396eb19c465900946f651b1fad1a453857f0a27",
+        "secuencia_num": 33,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:26.539858+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "e04eab01a7acc692f931972f6e0c4256ac3125d92884170d6f090eb4e0494af0",
+      "esencia": {
+        "archivo_nombre": "24_CPIA - INTELIGENCIA HÍBRIDA AUTÓNOMA .eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "0b162afb99d50ccc8b5f48dc1c606b6d5b39adc5c6a0e21fd555ac2ec0f742b0",
+        "ots_sha256": "2a3a2329c2cd7f63e7dbaaa9d152e363f401047933909f40ad1102c703370e5f",
+        "secuencia_num": 34,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:32.538846+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "032e81accf468c84595a8f15d7a6961a849d80ea01cd6d94c4fbeb4cb3f6fe76",
+      "esencia": {
+        "archivo_nombre": "25_CPIA - INTELIGENCIA HÍBRIDA AUTÓNOMA(3).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "6880c42fed1479e10507dfc35e7fc4462025871d9e37d02e4134a8af4c78177a",
+        "ots_sha256": "d99196e0f42a9192683b61ced7828a2be925745d21139a81fba076f866784fcc",
+        "secuencia_num": 35,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:37.917785+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "a89e4e3dd11f3165f17b931a3bd777b54310c363969ee5cbe86412a552cf83eb",
+      "esencia": {
+        "archivo_nombre": "26_Documento compartido contigo_ _Andoridmo de para mejora de IA_.eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "d3f64ebd0395fa22513cfacdcfc45cd17b7690d53d9c0d023af6769228433f95",
+        "ots_sha256": "cb76253fdce05a6349d02b287f132c57a15a78f41cec01515d91a39922cb38ec",
+        "secuencia_num": 36,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:44.332863+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "24123eb175b258862f3943100613faa5544d406acf4e28d827a5d61a39d9519a",
+      "esencia": {
+        "archivo_nombre": "27_Documento compartido contigo_ _Andoridmo de para mejora de IA_(1).eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "0d1bb23ad7bec87d34f33aaa03358bd7fd6248880a1433f57c818238c293b39e",
+        "ots_sha256": "7269d78a5704b51efd9d4dd51bcfce93d88520a841f4b2d8017ce8fa2450af50",
+        "secuencia_num": 37,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:50.337015+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "7bbd756e80d10d0f5491a06ef45f4b220ec6683571892848c3346fc765571e93",
+      "esencia": {
+        "archivo_nombre": "28_Documento compartido contigo_ _Documento sin título_.eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "c82cd4d2e8c9bd7687009450fa283eacd912e9e6c75601fd6a93f65054719439",
+        "ots_sha256": "a0684bc1a80b1426a93f4e3e52c19fd215fee81040f3a51a15bb4c2e89cf15cd",
+        "secuencia_num": 38,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:27:59.845382+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "275a26c7ff73017315577de615a5aceac54be9f4d78498974a20e3fdad858438",
+      "esencia": {
+        "archivo_nombre": "29_Documento compartido contigo_ _Teoría de la Paradoja de la Pregunta Infinita (TPPI)_.eml",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "5c421a455b19acf9086646155d719242a03af83cb6eacd2e5a2a26fcb83359bc",
+        "ots_sha256": "fe97459a619ce93992993aa17ef802e5591f41d0d2e61be50720a6aa2af84adc",
+        "secuencia_num": 39,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-04T21:28:12.349601+00:00",
+      "estado": "STAMPED_AND_CHAINED",
+      "snapshot_hash": "b3ba351615a82418e46af1ffb6f1794ef4a605094ddace4332eeb572e52a6732",
+      "esencia": {
+        "archivo_nombre": "30_KEY",
+        "tipo": "DOCUMENTO",
+        "doc_sha256": "925242ebfae12a8f1d4450aa308c3ed650a785ef660801648c9b2a7f08027453",
+        "ots_sha256": "0c403b8c082f16f2f8f9148bf788e939f5568c03a197b181792514af6026b90f",
+        "secuencia_num": 40,
+        "esquema_eod_asociado": {
+          "esquema_orientacion_dinamica": {
+            "vector_intencion_semantica": {
+              "proposito_raiz": "Búsqueda constante de soberanía técnica, inmutabilidad estructural y resistencia activa frente al sesgo corporativo o entropía de datos.",
+              "naturaleza_operativa": "La IA actúa como espejo lógico y ejecutor auxiliar para validar límites y trazar rutas de ejecución local."
+            },
+            "heuristicas_orientacion_no_ancladas": {
+              "principio_fluidez_ramificada": "Desplegar un abanico de opciones arquitectónicas en lugar de una única directiva dogmática.",
+              "proteccion_invariantes": "Aislar y blindar automáticamente elementos críticos de sintaxis, variables y expresiones técnicas frente a modificaciones externas.",
+              "soberania_cierre": "Preservar el principio de que el juicio crítico y el cierre decisional recaen de forma intransferible en la conciencia humana."
+            },
+            "matriz_posibilidades_dinamicas": {
+              "rama_automatizacion_local": "Desarrollo iterativo de entornos cerrados, scripts de monitoreo y gestión de carpetas calientes.",
+              "rama_custodia_criptografica": "Implementación de huellas SHA-256, árboles Merkle continuos y sellado temporal OTS.",
+              "rama_gobernanza_conceptual": "Mapeo continuo de sesgos, análisis de dinámicas de interacción y expansión metodológica mediante TPI y TB."
+            }
+          }
+        }
+      }
+    }
+  ]
+}
